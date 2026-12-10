@@ -228,7 +228,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (skillsGrid) skillsObserver.observe(skillsGrid);
 
   /* ---------- Reveal-on-scroll for cards & sections ---------- */
-  const revealTargets = document.querySelectorAll('.project-card, .about-text, .about-image, .now-panel, .contact-container');
+  const revealTargets = document.querySelectorAll('.project-card, .about-text, .now-panel, .contact-container');
   revealTargets.forEach(el => el.classList.add('reveal'));
 
   const revealObserver = new IntersectionObserver((entries) => {
