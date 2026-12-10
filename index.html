@@ -65,8 +65,15 @@
   <section id="about" class="about">
     <h2 class="section-title">About Me</h2>
     <div class="about-container">
-      <div class="about-image">
-        <img src="projects/image1.png" alt="Colorful 3D lettering welcome graphic for Lwaano Siakalima" loading="lazy">
+      <div class="about-image profile-card">
+        <div class="profile-monogram" aria-hidden="true">LS</div>
+        <h3 class="profile-name">Lwaano Siakalima</h3>
+        <p class="profile-role">Software Engineer &amp; Web Developer</p>
+        <ul class="profile-facts">
+          <li><i class="fa-solid fa-code"></i> Full-stack web applications</li>
+          <li><i class="fa-solid fa-database"></i> Database design &amp; management</li>
+          <li><i class="fa-solid fa-network-wired"></i> Networking &amp; IT support</li>
+        </ul>
       </div>
       <div class="about-text glass-card">
         <p>
@@ -217,6 +224,32 @@
       <button class="filter-chip active" data-filter="all">All</button>
     </div>
     <div class="projects-grid" id="projectsGrid">
+      <!-- FNK's Portfolio -->
+      <div class="glass-card project-card" data-tags="HTML,CSS,JavaScript">
+        <span class="project-badge">New</span>
+        <div class="project-content">
+          <div class="project-icon"><i class="fa-solid fa-film"></i></div>
+          <h3>FNK's Portfolio</h3>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <p class="project-description">
+            A black-and-silver portfolio site for a videographer and filmmaker, with a photo gallery, embedded video work
+            and a WhatsApp booking form. All content lives in one data file, with no dependencies or build step.
+          </p>
+          <div class="project-links">
+            <a href="https://fknportfolio.netlify.app/" class="btn-neon" target="_blank" rel="noopener">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+            </a>
+            <a href="https://github.com/Lwaano/fkn-portfolio" class="btn-neon btn-ghost" target="_blank" rel="noopener">
+              <i class="fa-brands fa-github"></i> View Code
+            </a>
+          </div>
+        </div>
+      </div>
+
       <!-- Church Registration System -->
       <div class="glass-card project-card" data-tags="JavaScript,React,Node.js">
         <span class="project-badge">Actively Building</span>

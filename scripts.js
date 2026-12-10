@@ -296,9 +296,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   projectCards.forEach(card => applyTilt(card));
 
-  const aboutImage = document.querySelector('.about-image');
-  if (aboutImage) applyTilt(aboutImage, { maxTilt: 10, lift: 0 });
-
   /* ---------- About stats (live GitHub repo count + computed page counts) ---------- */
   async function loadAboutStats() {
     const reposEl = document.getElementById('statRepos');
